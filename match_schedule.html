@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRC Scouting - Match Schedule</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="schedule-page">
+
+    <nav class="navbar">
+        <div class="container">
+            <h1>FRC Scouting App</h1>
+            <ul>
+                <li><a href="team_insert.html">Add Team</a></li>
+                <li><a href="match_schedule.html" class="active">Match Schedule</a></li>
+                <li><a href="dashboard.html">Scouting Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main class="card">
+            <h2>Create Competition Schedule</h2>
+            <p>Define the matches and teams for a new competition.</p>
+            
+            <div class="form-group">
+                <label for="competitionName">Competition Name</label>
+                <input type="text" id="competitionName" placeholder="e.g., Midwest Regional 2025" required>
+            </div>
+
+            <hr>
+
+            <h3>Matches</h3>
+            <div id="matches-container">
+                </div>
+
+            <div class="button-group">
+                <button id="add-match-btn">Add Match</button>
+                <button id="save-schedule-btn" class="primary">Save Schedule</button>
+            </div>
+            
+            <div id="feedback-message" class="feedback"></div>
+        </main>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

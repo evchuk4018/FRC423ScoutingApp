@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRC Scouting - Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="dashboard-page">
+
+    <nav class="navbar">
+        <div class="container">
+            <h1>FRC Scouting App</h1>
+            <ul>
+                <li><a href="team_insert.html">Add Team</a></li>
+                <li><a href="match_schedule.html">Match Schedule</a></li>
+                <li><a href="dashboard.html" class="active">Scouting Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main class="card">
+            <h2>Scouting Dashboard</h2>
+            
+            <div class="form-group">
+                <label for="competition-select">Select Competition</label>
+                <select id="competition-select">
+                    <option value="">Loading Competitions...</option>
+                </select>
+            </div>
+            
+            <div class="form-group" id="match-select-container" style="display: none;">
+                <label for="match-select">Select Match</label>
+                <select id="match-select">
+                    <option value="">-- Select a Match --</option>
+                </select>
+            </div>
+
+            <div id="teams-display" style="display: none;">
+                <h3>Current Match</h3>
+                <div class="alliance-display">
+                    <div id="red-alliance-display" class="alliance red"></div>
+                    <div id="blue-alliance-display" class="alliance blue"></div>
+                </div>
+                <h4>Select a Team to Scout:</h4>
+                <div id="scouting-buttons-container" class="button-group wrap">
+                    </div>
+            </div>
+             <div id="feedback-message" class="feedback"></div>
+        </main>
+    </div>
+
+    <div id="scouting-modal" class="modal-overlay" style="display: none;">
+        <div class="modal-content card">
+            <span class="close-modal">&times;</span>
+            <h3 id="modal-title">Scouting Team TTT in Match MM</h3>
+            <form id="scouting-form">
+                <input type="hidden" id="scout-team-number">
+                <input type="hidden" id="scout-match-number">
+                
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="coral-scored">Coral Scored</label>
+                        <input type="number" id="coral-scored" value="0" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="algae-scored">Algae Scored</label>
+                        <input type="number" id="algae-scored" value="0" min="0">
+                    </div>
+                    <div class="form-group">
+                        <label for="cycle-time">Avg. Cycle Time (sec)</label>
+                        <input type="text" id="cycle-time" placeholder="e.g., 25s">
+                    </div>
+                </div>
+
+                <div class="checkbox-group">
+                    <label>
+                        <input type="checkbox" id="participated-endgame">
+                        Participated in Endgame
+                    </label>
+                    <label>
+                        <input type="checkbox" id="successful-endgame">
+                        Successful Endgame
+                    </label>
+                    <label>
+                        <input type="checkbox" id="played-defense">
+                        Played Defense
+                    </label>
+                </div>
+
+                <button type="submit" class="primary">Save Data</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>

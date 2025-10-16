@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FRC Scouting - Add Team</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body id="team-entry-page">
+
+    <nav class="navbar">
+        <div class="container">
+            <h1>FRC Scouting App</h1>
+            <ul>
+                <li><a href="team_insert.html" class="active">Add Team</a></li>
+                <li><a href="match_schedule.html">Match Schedule</a></li>
+                <li><a href="dashboard.html">Scouting Dashboard</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <div class="container">
+        <main class="card">
+            <h2>Create New Team File</h2>
+            <p>Enter a team number to create its CSV data file. This must be done before scouting data can be saved for that team.</p>
+            <form id="add-team-form" class="form-group">
+                <label for="teamNumber">Team Number</label>
+                <input type="number" id="teamNumber" placeholder="e.g., 423" required>
+                <button type="submit">Create Team File</button>
+            </form>
+            <div id="feedback-message" class="feedback"></div>
+        </main>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
